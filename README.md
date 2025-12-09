@@ -1,7 +1,3 @@
 # info
 
-mailto:mtx@nekoarch.cc
-
-public key: `./mtx.asc`
-
-`//:~`
+please send mail to zeyi2 at nekoarch.cc
